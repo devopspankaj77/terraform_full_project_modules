@@ -1,16 +1,15 @@
-.terraform
-.terraform.lock.hcl
+# Terraform
+.terraform/
 *.tfstate
 *.tfstate.backup
-.terraform.tfstate
-.terraform.tfstate.backup
-*.tfvars
-*.tfvars.json
-*.tfvars.yaml
-*.tfvars.yml
-*.tfvars.tfvars
-*.tfvars.tfvars.json
-*.tfvars.tfvars.yaml
-*.tfvars.tfvars.yml
-*.tfvars.tfvars.tfvars
-*.tfvars.tfvars.tfvars.json
+.terraform.lock.hcl
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
